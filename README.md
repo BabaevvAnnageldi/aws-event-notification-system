@@ -32,6 +32,14 @@ watches the Lambda's own error count and — if it's ever greater than
 zero — publishes to the same SNS topic, so failures get surfaced the same
 way successes do.
 
+## Dashboard
+
+A CloudWatch dashboard tracking the Lambda's invocation count and error
+count — the visible confirmation that the pipeline runs cleanly (one
+invocation, zero errors, from the test upload below):
+
+![CloudWatch dashboard showing Lambda invocations and errors](screenshots/cloudwatch-dashboard.png)
+
 ## Services used, and why
 
 | Service | Role |

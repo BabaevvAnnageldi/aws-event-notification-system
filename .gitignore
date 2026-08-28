@@ -3,3 +3,4 @@
 .terraform/
 *.zip
 .terraform.lock.hcl
+.DS_Store
